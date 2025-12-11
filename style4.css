@@ -1,0 +1,85 @@
+body {
+    background-image: url(Gemini_Generated_Image_ojmlxrojmlxrojml.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    box-shadow: 1px 1px 1px 1px  gray ;
+    transform: translateY(50px);
+    animation: fadeInUp 1s ease-out forwards;
+    }
+    body :nth-child(1) { animation-delay: 0.2s; }
+    body :nth-child(2) { animation-delay: 0.4s; }
+    body :nth-child(3) { animation-delay: 0.6s; }
+    body :nth-child(4) { animation-delay: 0.8s; }
+    body :nth-child(5) { animation-delay: 1s; }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    body {
+    background-image: url(Gemini_Generated_Image_ojmlxrojmlxrojml.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    box-shadow: 1px 1px 1px 1px  gray ;
+    transform: translateY(50px);
+    animation: fadeInUp 1s ease-out forwards;
+    }
+h1 {
+    font-family: 'Khmer OS Muol Light',sans-serif;
+    color: white
+}
+#back {
+    font-family: 'Khmer OS Muol Light', sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 15px 25px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+    display: block;
+}
+#back:hover {
+    background-color: lightgray;
+    cursor: pointer;
+}
+#jeans {
+    font-family: 'Khmer OS Muol Light', sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 35px 25px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+    display: block;
+}
+#jeans:hover {
+    background-color: lightgray;
+    cursor: pointer;
+}
+nav {
+    border-radius: 30px 50px;
+    font-family: 'Khmer OS Battambang',sans-serif;
+    background-color: white;
+    width: 150px;
+    font-size: 15px;
+    margin-left: 5px;
+    box-shadow: 2px 2px 2px 2px gray ;
+}
+a {
+    text-decoration: none;
+    color: black;
+    margin-right: 25px;
+}
+#clothes {
+    margin-left: 27px;
+}

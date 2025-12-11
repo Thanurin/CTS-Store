@@ -1,0 +1,116 @@
+body {
+    background-image: url(Gemini_Generated_Image_ojmlxrojmlxrojml.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    box-shadow: 1px 1px 1px 1px  gray ;
+    transform: translateY(50px);
+    animation: fadeInUp 1s ease-out forwards;
+    }
+    body :nth-child(1) { animation-delay: 0.2s; }
+    body :nth-child(2) { animation-delay: 0.4s; }
+    body :nth-child(3) { animation-delay: 0.6s; }
+    body :nth-child(4) { animation-delay: 0.8s; }
+    body :nth-child(5) { animation-delay: 1s; }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+h1 {
+    font-family: 'Khmer OS Muol Light', sans-serif;
+    font-size: 50px;
+    color: white;
+    text-shadow: 2px 2px 5px gray;
+}
+img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 5px 5px 5px 5px white ;
+}
+#first {
+    box-shadow: 1px 1px 1px 1px gray ;
+    width: 100%;
+    height: 100px;
+    color: white;
+    background-color: black;
+    border-radius: 15px 25px;
+    font-size: 40px;
+    font-family: 'Khmer OS Muol Light', sans-serif;
+    text-align: center;
+}
+#About {
+    font-family: Khmer OS Muol Light,sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 15px 25px;
+    width: 200px;
+    height: 50px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+}
+#contact {
+    font-family: Khmer OS Muol Light,sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 15px 25px;
+    width: 200px;
+    height: 50px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+}
+#new\ stocks {
+    font-family: Khmer OS Muol Light,sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 15px 25px;
+    width: 400px;
+    height: 50px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+}
+#About:hover {
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+#contact:hover {
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+#new\ stocks:hover {
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+#ចូលទៅមើលទំនិញ {
+    font-family: Khmer OS Muol Light,sans-serif;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 15px 25px;
+    width: 300px;
+    height: 50px;
+    box-shadow: 2px 2px 2px 2px gray ;
+    margin: 20px;
+    transform: 5s solid;
+}
+#ចូលទៅមើលទំនិញ:hover {
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
